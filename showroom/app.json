@@ -1,0 +1,54 @@
+{
+  "slug": "near-pass",
+  "name": "Near Pass",
+  "tag": "Android",
+  "tagline": "Sache quand tes amis sont tout près.",
+  "pitch": "Ajoute tes amis par QR code, puis vois à quelle distance ils sont, en Bluetooth et Ultra-Wideband. Tout reste entre vos téléphones, sans compte ni serveur.",
+  "accent": "#a261ac",
+  "glow": "#c58ad0",
+  "btn_text": "#120612",
+  "format": "phone",
+  "chips": [
+    "Android",
+    "BLE + UWB",
+    "Zéro serveur"
+  ],
+  "hero_hint": "L'écran principal avec un ami à proximité",
+  "icon": "icon.png",
+  "links": [],
+  "legal": [],
+  "privacy_page": "index.html",
+  "features": [
+    {
+      "title": "Ajouter un ami",
+      "text": "Par QR code, ou « à proximité » : les deux téléphones comparent un code à six chiffres, et l'échange est chiffré de bout en bout.",
+      "hint": "L'écran « Ajouter à proximité » ou le scan du QR code"
+    },
+    {
+      "title": "Seulement entre amis mutuels",
+      "text": "Pour voir quelqu'un, il faut que vous vous soyez ajoutés tous les deux. Une demande reste en attente tant que l'autre ne l'a pas acceptée.",
+      "hint": "Un ami « en attente de sa confirmation » dans la liste"
+    },
+    {
+      "title": "Distance et direction",
+      "text": "La distance et la direction de tes amis, mesurées en Ultra-Wideband quand ton téléphone le permet. Sinon, une estimation en Bluetooth.",
+      "hint": "La vue de proximité d'un ami"
+    },
+    {
+      "title": "Relais entre amis",
+      "text": "Un ami hors de portée apparaît quand un ami commun le capte, avec une fourchette de distance et le nom de celui qui le relaie.",
+      "hint": "Un ami « hors de portée · via » un autre ami"
+    },
+    {
+      "title": "En arrière-plan",
+      "text": "Option « Détection en arrière-plan » : une alerte quand un ami arrive à proximité, avec un bouton pour tout arrêter.",
+      "hint": "L'alerte d'un ami à proximité ou le réglage"
+    },
+    {
+      "title": "Mon code",
+      "text": "Ton QR code personnel, et un bouton « Régénérer mon code » qui révoque l'accès de tous tes amis actuels.",
+      "hint": "L'écran « Mon code »"
+    }
+  ],
+  "shots": []
+}

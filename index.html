@@ -6,8 +6,8 @@
 <title>Politique de confidentialité — Near Pass</title>
 <meta name="description" content="Politique de confidentialité de l'application Android Near Pass.">
 <style>
-  :root { color-scheme: light dark; --bg:#fafafa; --fg:#1d1b20; --muted:#5f5b66; --accent:#2f5bea; --card:#ffffff; --line:#e3e1e8; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#141318; --fg:#e8e6ec; --muted:#a9a5b1; --accent:#8fa8ff; --card:#1d1b22; --line:#2f2c36; } }
+  :root { color-scheme: light dark; --bg:#fafafa; --fg:#1d1b20; --muted:#5f5b66; --accent:#75427c; --card:#ffffff; --line:#e3e1e8; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141318; --fg:#e8e6ec; --muted:#a9a5b1; --accent:#c58ad0; --card:#1d1b22; --line:#2f2c36; } }
   * { box-sizing: border-box; }
   body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
   main { max-width:720px; margin:0 auto; padding:32px 16px 64px; }
@@ -23,7 +23,7 @@
 <body>
 <main>
   <h1>Politique de confidentialité — Near Pass</h1>
-  <p class="date">Dernière mise à jour : 30 octobre 2026</p>
+  <p class="date">Dernière mise à jour : 23 décembre 2026</p>
 
   <p>Near Pass est une application Android qui permet de voir quand des amis sont à proximité, grâce au Bluetooth Low Energy et à l'Ultra-Wideband (UWB).</p>
   <p class="summary"><strong>En résumé : Near Pass n'envoie aucune donnée à un serveur. Tout reste sur ton téléphone.</strong></p>
@@ -52,7 +52,7 @@
   <p>Quand tu scannes le QR code d'un ami, ton téléphone lui envoie ton identité (ton nom, ton identifiant et ta clé) en Bluetooth, dès qu'il est à portée, pour qu'il t'ajoute en retour. Cette demande est <strong>chiffrée avec la clé de son QR code</strong> : seule une personne qui possède ce QR code peut la fabriquer ou la lire. Il doit l'accepter ; tant qu'il ne l'a pas fait, vous ne vous voyez pas l'un l'autre. S'il refuse, plus aucune demande ne lui est envoyée.</p>
 
   <h2>Relais entre amis</h2>
-  <p>Pour que tes amis puissent estimer à quelle distance se trouvent d'autres amis hors de leur portée, ton téléphone diffuse en Bluetooth, <strong>pour chacun de tes amis proches, un fragment du jeton aléatoire de cet ami et la distance à laquelle tu le captes</strong>. Aucun nom ni identifiant n'est diffusé : seules les personnes qui ont déjà cet ami dans leur liste peuvent rattacher l'information à lui. Elle n'est utilisée que par l'appli de tes amis, pour afficher « hors de portée · via un ami » avec une fourchette de distance.</p>
+  <p>Pour que tes amis puissent estimer à quelle distance se trouve une personne hors de leur portée, ton téléphone diffuse en Bluetooth, <strong>pour les personnes Near Pass qu'il capte autour de toi (tes amis comme les autres utilisateurs de l'appli), un fragment de leur jeton aléatoire et la distance estimée à laquelle tu les captes</strong>. Ce jeton change toutes les 10 minutes et ne contient aucun nom ni identifiant : ton téléphone ne sait pas à qui appartient celui d'une personne qui n'est pas ton amie, et ne le conserve pas (il reste en mémoire quelques secondes, jamais enregistré ni envoyé sur Internet). Seules les personnes qui ont déjà cette personne comme amie, et qui sont aussi tes amies, peuvent rattacher l'information à elle ; elle ne sert qu'à afficher « hors de portée · via un ami » avec une fourchette de distance. Si tu ne veux pas participer à ce relais, désactive la détection ou le Bluetooth.</p>
 
   <h2>Autorisations demandées</h2>
   <ul>
@@ -68,13 +68,16 @@
   <h2>Enfants</h2>
   <p>Near Pass ne s'adresse pas aux enfants de moins de 13 ans.</p>
 
+  <h2>Éditeur</h2>
+  <p>Paname Dev.</p>
+
   <h2>Contact</h2>
-  <p>Pour toute question : <a href="mailto:contact@grandpaname.fun">contact@grandpaname.fun</a></p>
+  <p>Pour toute question : <a href="mailto:contact@panamedev.fr">contact@panamedev.fr</a></p>
 
   <h2>Modifications</h2>
   <p>Si cette politique change, la nouvelle version sera publiée à cette adresse avec une nouvelle date de mise à jour.</p>
 
-  <footer>Near Pass · app.nearpass</footer>
+  <footer>© 2026 · Codé par Claude, pensé par Paname Dev · contact@panamedev.fr</footer>
 </main>
 </body>
 </html>
